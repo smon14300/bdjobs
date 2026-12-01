@@ -1,0 +1,4 @@
+# Generated at build time from content/taxonomies/redirects.json.
+# Do not edit dist/_redirects by hand — edit the JSON and rebuild.
+# Supported codes: 301, 302, 303, 307, 308. (410 is handled by a Pages Function.)
+/jobs/old-senior-officer-2025  /jobs/senior-officer-cash-demo-bank/  301

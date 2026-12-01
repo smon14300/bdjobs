@@ -1,0 +1,21 @@
+{
+  "name": "BD Job Portal",
+  "short_name": "BD Jobs",
+  "description": "Latest government, private, bank and NGO jobs in Bangladesh.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b6b45",
+  "icons": [
+    {
+      "src": "/uploads/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

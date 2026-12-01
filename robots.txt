@@ -1,0 +1,7 @@
+# robots.txt — generated at build time
+User-agent: *
+Allow: /
+# Search result pages are noindex; keep crawlers on the canonical lists.
+Disallow: /jobs/?*
+
+Sitemap: https://smon14300.github.io/bdjobs/sitemap-index.xml
