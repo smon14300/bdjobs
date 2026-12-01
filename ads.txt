@@ -1,0 +1,4 @@
+# ads.txt — generated at build time from content/config/settings.json
+# A missing ads.txt costs revenue: authorised buyers will not bid.
+# No AdSense publisher id is configured yet, so there is nothing to declare.
+# Set ads.client in content/config/settings.json once AdSense is approved.
