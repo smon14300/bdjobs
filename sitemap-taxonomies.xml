@@ -7,6 +7,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://smon14300.github.io/bdjobs/jobs/sector/ngo/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://smon14300.github.io/bdjobs/category/education/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
@@ -19,6 +25,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://smon14300.github.io/bdjobs/category/ngo-jobs/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://smon14300.github.io/bdjobs/location/dhaka/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
@@ -26,6 +38,12 @@
   </url>
   <url>
     <loc>https://smon14300.github.io/bdjobs/location/barishal/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smon14300.github.io/bdjobs/location/khulna/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
